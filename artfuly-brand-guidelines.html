@@ -951,6 +951,11 @@
       color: var(--grey);
     }
 
+    /* ── SCALE CHIPS ── */
+    .scale-chip { font: 700 12px/1 Montserrat, sans-serif; padding: 7px 10px; border-radius: 4px; background: #C5E6E7; color: #233030; }
+    .scale-chip.spare { background: #F3F0F0; color: #666; }
+    .scale-note { font: 400 11px/1.5 Montserrat, sans-serif; color: #666; margin: 0 0 14px; }
+
     /* ── SPEC TABLE ── */
     .spec-table {
       width: 100%;
@@ -1405,7 +1410,7 @@
           <div class="swatch-info">
             <div class="swatch-name">Retro Teal</div>
             <div class="swatch-hex teal">#84cacc</div>
-            <div class="swatch-use">Links, hover states, share buttons, borders, logo circle.</div>
+            <div class="swatch-use">Share buttons, borders, logo circle. Not for body text links, which use #037A8E.</div>
           </div>
         </div>
         <div class="colour-swatch">
@@ -1521,6 +1526,86 @@
       <p class="section-desc">Montserrat handles all structural type. Merriweather is used exclusively for article body paragraphs to aid long-form reading. The two fonts are never mixed within a single text block.</p>
     </div>
 
+    <div class="subsection" id="a-type-scale-125">
+      <div class="sub-label teal">Heading and body styles · 1.25 scale</div>
+      <p class="section-desc" style="margin-bottom:16px;">Every artfuly.com size sits on one scale: a 16px base, with each step 1.25 times the one before. The steps are 10, 13, 16, 20, 25, 31, 39, 49, 61 and 76px, rounded to whole pixels. Use these sizes only.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px;">
+        <span class="scale-chip">10</span><span class="scale-chip">13</span><span class="scale-chip">16</span><span class="scale-chip">20</span><span class="scale-chip">25</span><span class="scale-chip">31</span><span class="scale-chip">39</span><span class="scale-chip spare">49</span><span class="scale-chip spare">61</span><span class="scale-chip">76</span>
+      </div>
+      <p class="scale-note">Grey chips (49, 61) are reserved for display sizes and are not used on artfuly.com yet.</p>
+
+      <div class="sub-label grey">On the scale · headings and body</div>
+      <table class="spec-table">
+        <thead><tr><th>Style</th><th>Size · weight · line height</th><th>Sample</th></tr></thead>
+        <tbody>
+          <tr><td>H1</td><td>39px · 900 · 1.15</td><td><span style="font:900 39px/1.15 Montserrat,sans-serif;color:#233030;letter-spacing:-0.01em;">Heading 1</span></td></tr>
+          <tr><td>H2</td><td>31px · 700 · 1.25</td><td><span style="font:700 31px/1.25 Montserrat,sans-serif;color:#233030;">Heading 2</span></td></tr>
+          <tr><td>H3</td><td>25px · 700 · 1.3</td><td><span style="font:700 25px/1.3 Montserrat,sans-serif;color:#233030;">Heading 3</span></td></tr>
+          <tr><td>H4</td><td>20px · 700 · 1.4</td><td><span style="font:700 20px/1.4 Montserrat,sans-serif;color:#233030;">Heading 4</span></td></tr>
+          <tr><td>H5</td><td>16px · 700 caps · 1.4</td><td><span style="font:700 16px/1.4 Montserrat,sans-serif;color:#233030;text-transform:uppercase;letter-spacing:.06em;">Heading 5 label</span></td></tr>
+          <tr><td>H6</td><td>13px · 600 · 1.4 (proposed, now 16px · 500 on course form headings)</td><td><span style="font:600 13px/1.4 Montserrat,sans-serif;color:#666;">Heading 6 meta</span></td></tr>
+          <tr><td>Body, pages outside articles</td><td>16px · 400 · 1.65 (proposed, now 14px on cards, 16px on intros)</td><td><span style="font:400 16px/1.65 Montserrat,sans-serif;color:#233030;">Body copy for pages, cards and forms.</span></td></tr>
+          <tr><td>Caption</td><td>13px · 400 · 1.5</td><td><span style="font:400 13px/1.5 Montserrat,sans-serif;color:#555;">Caption and small print.</span></td></tr>
+          <tr><td>Article body</td><td>Merriweather 16px · 400 · 1.8</td><td><span style="font:400 16px/1.8 Merriweather,serif;color:#233030;">Article paragraphs read comfortably at this size.</span></td></tr>
+          <tr><td>Article link</td><td>Body size, #037A8E, underlined</td><td><span style="font:400 16px/1.8 Merriweather,serif;color:#233030;"><a href="#" style="color:#037A8E;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;" onclick="return false;">A link inside article text</a></span></td></tr>
+        </tbody>
+      </table>
+
+            <div class="sub-label grey" style="margin-top:32px;">Not on the scale yet · current and suggested</div>
+      <p class="section-desc" style="margin-bottom:14px;">Current sizes were measured in the browser on the live sites (artfuly.com home, tools, courses and an article; rachaelpage.com home and a project page). Samples are at real size. Review each row and say which to adopt.</p>
+      <table class="spec-table">
+        <thead><tr><th>Style</th><th>Used for</th><th>Current (measured live)</th><th>Suggested</th><th>Sample: current</th><th>Sample: suggested</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Page title H1</td><td>Article and tool page titles</td><td>40px · 900</td><td>39px · 900</td>
+            <td><span style="font:900 40px/1.2 Montserrat,sans-serif;color:#233030;">Design &amp; Workflow Tools</span></td>
+            <td><span style="font:900 39px/1.15 Montserrat,sans-serif;color:#233030;">Design &amp; Workflow Tools</span></td>
+          </tr>
+          <tr>
+            <td>Section heading H2</td><td>Section headings</td><td>30px · 700 (articles); 28 to 44px elsewhere</td><td>31px · 700</td>
+            <td><span style="font:700 30px/1.25 Montserrat,sans-serif;color:#233030;">Which should you choose?</span></td>
+            <td><span style="font:700 31px/1.25 Montserrat,sans-serif;color:#233030;">Which should you choose?</span></td>
+          </tr>
+          <tr>
+            <td>Sub-heading H3</td><td>Article sub-headings</td><td>22px · 700 (articles); 15px · 700 (home cards)</td><td>25px · 700</td>
+            <td><span style="font:700 22px/1.3 Montserrat,sans-serif;color:#233030;">Is DaVinci Resolve better than After Effects?</span></td>
+            <td><span style="font:700 25px/1.3 Montserrat,sans-serif;color:#233030;">Is DaVinci Resolve better than After Effects?</span></td>
+          </tr>
+          <tr>
+            <td>Card title H4</td><td>Tool, course and resource cards</td><td>18px · 700 (tools, courses); 15px · 700 (home)</td><td>20px · 700</td>
+            <td><span style="font:700 18px/1.3 Montserrat,sans-serif;color:#233030;">Jitter</span></td>
+            <td><span style="font:700 20px/1.3 Montserrat,sans-serif;color:#233030;">Jitter</span></td>
+          </tr>
+          <tr>
+            <td>Home hero heading</td><td>Home page hero only</td><td>64px · 800</td><td>76px · 800</td>
+            <td><span style="font:800 64px/1.05 Montserrat,sans-serif;color:#233030;">Fast-track your design</span></td>
+            <td><span style="font:800 76px/1.05 Montserrat,sans-serif;color:#233030;">Fast-track your design</span></td>
+          </tr>
+          <tr>
+            <td>Body copy</td><td>Page intros and descriptions</td><td>14px · 400 (card text); 16px · 400 (intro); 15px · 400 (promos)</td><td>16px · 400</td>
+            <td><span style="font:400 14px/1.6 Montserrat,sans-serif;color:#1d1d1d;">Interface copy for pages and cards.</span></td>
+            <td><span style="font:400 16px/1.65 Montserrat,sans-serif;color:#1d1d1d;">Interface copy for pages and cards.</span></td>
+          </tr>
+          <tr>
+            <td>Caption and small print</td><td>Disclosures, figure captions, card meta</td><td>12.5px to 14px · 400</td><td>13px · 400</td>
+            <td><span style="font:400 14px/1.5 Montserrat,sans-serif;color:#1d1d1d;">Typical portfolio thumbnail</span></td>
+            <td><span style="font:400 13px/1.5 Montserrat,sans-serif;color:#1d1d1d;">Typical portfolio thumbnail</span></td>
+          </tr>
+          <tr>
+            <td>Uppercase label</td><td>Section labels, tags, badges</td><td>10px to 12px · 700 caps</td><td>10px · 700 caps</td>
+            <td><span style="font:700 11px/1.4 Montserrat,sans-serif;color:#888;text-transform:uppercase;letter-spacing:.08em;">Design insights</span></td>
+            <td><span style="font:700 10px/1.4 Montserrat,sans-serif;color:#888;text-transform:uppercase;letter-spacing:.08em;">Design insights</span></td>
+          </tr>
+          <tr>
+            <td>Text link button</td><td>Promo and banner links</td><td>14px · 700</td><td>13px · 700</td>
+            <td><span style="font:700 14px/1.4 Montserrat,sans-serif;color:#048BA2;">See the book →</span></td>
+            <td><span style="font:700 13px/1.4 Montserrat,sans-serif;color:#048BA2;">See the book →</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="scale-note" style="margin-top:10px;">Measured sizes differ by page, so each row lists the range found. Ten pixels is the smallest scale step and too small for uppercase labels, so 13px is suggested.</p>
+    </div>
+
     <div class="subsection" id="a-type-montserrat">
       <div class="sub-label teal">Montserrat — primary</div>
       <div class="type-block">
@@ -1533,49 +1618,7 @@
           <div style="font-family:'Montserrat',sans-serif;font-size:40px;font-weight:800;color:#233030;letter-spacing:-0.03em;line-height:1.1;margin-bottom:8px;">Design better, teach better.</div>
           <div style="font-family:'Montserrat',sans-serif;font-size:15px;font-weight:400;color:#555;line-height:1.7;">Artfuly is a design education platform created by Rachael Page, a UX and product designer with 20+ years of experience.</div>
         </div>
-        <div class="type-scale">
-          <div class="type-scale-label">Type scale — artfuly.com</div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">40px · 800</span>
-            <span class="type-scale-use">Hero display heading</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:24px;font-weight:800;color:#233030;letter-spacing:-0.03em;">Design better</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">28px · 700</span>
-            <span class="type-scale-use">Section heading (H2)</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:20px;font-weight:700;color:#233030;">Top Design Resources</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">22px · 700</span>
-            <span class="type-scale-use">Sub-section heading</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:16px;font-weight:700;color:#233030;">Free Design Tools</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">16px · 700</span>
-            <span class="type-scale-use">Card title, bold label</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:14px;font-weight:700;color:#233030;">ElevenLabs AI Voice</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">15px · 500</span>
-            <span class="type-scale-use">Card title (medium)</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:14px;font-weight:500;color:#233030;">How to sell on Spoonflower</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">14px · 400</span>
-            <span class="type-scale-use">Body / captions</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:13px;font-weight:400;color:#555;">Platform for creators and designers.</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">14px · 300</span>
-            <span class="type-scale-use">Nav links</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:13px;font-weight:300;color:#233030;">Design Resources</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">11px · 700</span>
-            <span class="type-scale-use">Uppercase label / meta tag</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:2px;">Design Insights</span>
-          </div>
-        </div>
+        
         <div class="type-rules">
           <div class="type-rule">
             <div class="type-rule-label do">Use</div>
@@ -1599,8 +1642,8 @@
         </div>
         <div class="type-preview">
           <div style="font-family:'Montserrat',sans-serif;font-size:20px;font-weight:700;color:#233030;margin-bottom:12px;">How to Use AI to Create Seamless Patterns</div>
-          <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#1d1d1d;max-width:540px;">Generating surface pattern designs with AI tools has become one of the fastest ways to build a Spoonflower portfolio. The key is knowing how to combine Midjourney prompts with Topaz Gigapixel for the final upscale.</p>
-          <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#1d1d1d;max-width:540px;margin-top:12px;font-style:italic;">Italic Merriweather for pull-quotes and callout text within articles.</p>
+          <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#233030;max-width:540px;">Generating surface pattern designs with AI tools has become one of the fastest ways to build a Spoonflower portfolio. The key is knowing how to combine Midjourney prompts with Topaz Gigapixel for the final upscale.</p>
+          <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#233030;max-width:540px;margin-top:12px;font-style:italic;">Italic Merriweather for pull-quotes and callout text within articles.</p>
         </div>
         <div class="type-rules">
           <div class="type-rule">
@@ -1764,10 +1807,10 @@
       <div class="sub-label teal">Article body — rich text</div>
       <div class="comp-frame" style="max-width:600px;">
         <h2 style="font-family:'Montserrat',sans-serif;font-size:20px;font-weight:700;color:#233030;margin-bottom:8px;">Section heading (H2)</h2>
-        <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#1d1d1d;margin-bottom:12px;">This is article body text set in Merriweather Regular at 16px with 1.8 line-height. Long-form reading comfort is the priority — the extra leading helps eyes track back across a full-width paragraph.</p>
-        <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#1d1d1d;margin-bottom:12px;"><a href="#" style="color:#048ba2;font-weight:700;text-decoration:underline;text-underline-offset:2px;cursor:default;">Inline prose link</a> — use the <code>.prose-link</code> class on all inline body text links (Montserrat and Merriweather pages). Colour: #048BA2, bold, underlined, inherits parent font-size. Never use the webflow.css default link style (18px/500/no-underline) for inline body links. <strong style="font-weight:700;">Bold uses Merriweather 700.</strong> <em>Italics use Merriweather Italic.</em></p>
+        <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#233030;margin-bottom:12px;">This is article body text set in Merriweather Regular at 16px with 1.8 line-height. Long-form reading comfort is the priority — the extra leading helps eyes track back across a full-width paragraph.</p>
+        <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#233030;margin-bottom:12px;"><a href="#" style="color:#037A8E;font-weight:400;text-decoration:underline;text-underline-offset:2px;cursor:default;">Inline prose link</a> — use the <code>.prose-link</code> class on all inline body text links (Montserrat and Merriweather pages). Colour: #048BA2, bold, underlined, inherits parent font-size. Never use the webflow.css default link style (18px/500/no-underline) for inline body links. <strong style="font-weight:700;">Bold uses Merriweather 700.</strong> <em>Italics use Merriweather Italic.</em></p>
         <h3 style="font-family:'Montserrat',sans-serif;font-size:16px;font-weight:700;color:#233030;margin-bottom:6px;">Sub-heading (H3)</h3>
-        <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#1d1d1d;">H2 and H3 inside articles revert to Montserrat 700 to maintain a clear typographic hierarchy against the Merriweather body.</p>
+        <p style="font-family:'Merriweather',serif;font-size:16px;line-height:1.8;color:#233030;">H2 and H3 inside articles revert to Montserrat 700 to maintain a clear typographic hierarchy against the Merriweather body.</p>
       </div>
     </div>
 
@@ -1880,7 +1923,7 @@
           <div class="swatch-info">
             <div class="swatch-name">Teal Accent</div>
             <div class="swatch-hex teal">#84cacc</div>
-            <div class="swatch-use">Links, hover states, section heading underlines, next-project arrow.</div>
+            <div class="swatch-use">Section heading underlines, next-project arrow, active filter pill. Not for links, which are black and underlined.</div>
           </div>
         </div>
         <div class="colour-swatch">
@@ -1929,7 +1972,7 @@
       </div>
 
       <div class="rule-box black" style="margin-top:20px;">
-        <strong>Teal is an accent, not a background.</strong> On rachaelpage.com, #84cacc appears as a 2px underline on section headings, as a colour for links and hover states, and as the "active" state on category filter pills. It is never used as a background on this site.
+        <strong>Teal is an accent, not a background.</strong> On rachaelpage.com, #84cacc appears as a 2px underline on section headings, as a hover underline colour, and as the "active" state on category filter pills. It is never used as a background on this site.
       </div>
     </div>
 
@@ -1987,6 +2030,95 @@
       <p class="section-desc">Montserrat is used throughout at weights from 300 to 800. Barlow Condensed appears in one specific context — testimonial blockquotes — for its distinctive condensed italic character.</p>
     </div>
 
+    <div class="subsection" id="rp-type-scale-125">
+      <div class="sub-label black">Heading and body styles · 18px base, 1.25 scale</div>
+      <p class="section-desc" style="margin-bottom:16px;">Every rachaelpage.com size sits on the same 1.25 scale from an 18px base, which is also the body size. The steps are 11.5, 14.4, 18, 22.5, 28, 35, 44, 55, 69 and 86px. The 86px display is the hero only. It is three steps above H1 (44, 55, 69, 86).</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px;"><span class="scale-chip spare">11.5</span><span class="scale-chip">14.4</span><span class="scale-chip">18</span><span class="scale-chip">22.5</span><span class="scale-chip">28</span><span class="scale-chip">35</span><span class="scale-chip">44</span><span class="scale-chip spare">55</span><span class="scale-chip">69</span><span class="scale-chip">86</span></div>
+      <p class="scale-note">Grey chips (11.5 and 55) are on the scale but not used by any style yet.</p>
+
+      <div class="sub-label grey">On the scale · headings and body</div>
+      <table class="spec-table">
+        <thead><tr><th>Style</th><th>Size · weight · line height</th><th>Sample</th></tr></thead>
+        <tbody>
+          <tr><td>Display (hero only)</td><td>86px · 800 · 1.0 (three steps above H1)</td><td><span style="font:800 86px/1 Montserrat,sans-serif;color:#000;letter-spacing:-0.03em;">Product</span></td></tr>
+          <tr><td>H1</td><td>44px · 800 · 1.1</td><td><span style="font:800 44px/1.1 Montserrat,sans-serif;color:#000;letter-spacing:-0.03em;">Heading 1</span></td></tr>
+          <tr><td>H2</td><td>35px · 800 · 1.2</td><td><span style="font:800 35px/1.2 Montserrat,sans-serif;color:#000;letter-spacing:-0.02em;">Heading 2</span></td></tr>
+          <tr><td>H3</td><td>28px · 700 · 1.25</td><td><span style="font:700 28px/1.25 Montserrat,sans-serif;color:#000;letter-spacing:-0.02em;">Heading 3</span></td></tr>
+          <tr><td>H4</td><td>22.5px · 700 · 1.3</td><td><span style="font:700 22.5px/1.3 Montserrat,sans-serif;color:#000;">Heading 4</span></td></tr>
+          <tr><td>H5 label</td><td>18px · 700 · 1.4</td><td><span style="font:700 18px/1.4 Montserrat,sans-serif;color:#000;">Heading 5 label</span></td></tr>
+          <tr><td>H6 meta label</td><td>11.5px · 600 caps · 1.4, #888</td><td><span style="font:600 11.5px/1.4 Montserrat,sans-serif;color:#888;text-transform:uppercase;letter-spacing:.08em;">Heading 6 meta</span></td></tr>
+          <tr><td>Body</td><td>18px · 400 · 1.6</td><td><span style="font:400 18px/1.6 Montserrat,sans-serif;color:#000;">I design apps and websites, from first sketches to launch.</span></td></tr>
+          <tr><td>Caption</td><td>14.4px · 400 · 1.5, black</td><td><span style="font:400 14.4px/1.5 Montserrat,sans-serif;color:#000;">Dates, captions and excerpts.</span></td></tr>
+          <tr><td>Link</td><td>Body size, black, bold, underlined</td><td><span style="font:400 18px/1.6 Montserrat,sans-serif;color:#000;">See the <a href="#" onclick="return false;" style="color:#000;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;">case study</a> for the full story.</span></td></tr>
+        </tbody>
+      </table>
+      <p class="scale-note" style="margin-top:10px;">Mobile step-down: below 768px the display drops from 86px to 69px and H1 from 44px to 35px. Every other step stays the same.</p>
+
+      <div class="sub-label grey" style="margin-top:32px;">Not on the scale yet · current and suggested</div>
+      <p class="section-desc" style="margin-bottom:14px;">Current sizes were measured in the browser on the live sites: artfuly.com home, tools, courses and an article, and rachaelpage.com home and a project page. Suggested sizes are the nearest step on the 18px scale. Samples are at real size.</p>
+      <table class="spec-table">
+        <thead><tr><th>Style</th><th>Used for</th><th>Current (measured live)</th><th>Suggested (18px scale)</th><th>Sample: current</th><th>Sample: suggested</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Page title H1</td><td>Project page titles</td><td>30px · 700</td><td>44px · 800</td>
+            <td><span style="font:700 30px/1.2 Montserrat,sans-serif;color:#000;">Ticklists App</span></td>
+            <td><span style="font:800 44px/1.1 Montserrat,sans-serif;color:#000;letter-spacing:-0.03em;">Ticklists App</span></td>
+          </tr>
+          <tr>
+            <td>Section heading H2</td><td>Section headings (Experience, Skills, Featured Work); Testimonials</td><td>30px · 300; 32px · 700; Testimonials 60px · 300</td><td>35px · 800</td>
+            <td><span style="font:300 30px/1.2 Montserrat,sans-serif;color:#000;">Experience</span></td>
+            <td><span style="font:800 35px/1.2 Montserrat,sans-serif;color:#000;letter-spacing:-0.02em;">Experience</span></td>
+          </tr>
+          <tr>
+            <td>Sub-heading H3</td><td>Project sub-headings (e.g. Impact)</td><td>22px · 700</td><td>28px · 700</td>
+            <td><span style="font:700 22px/1.3 Montserrat,sans-serif;color:#000;">Impact</span></td>
+            <td><span style="font:700 28px/1.25 Montserrat,sans-serif;color:#000;">Impact</span></td>
+          </tr>
+          <tr>
+            <td>Card title H4</td><td>Project cards</td><td>17px · 700 (home); 20px · 700 (cards); 30px · 700 (Ticklists card)</td><td>22.5px · 700</td>
+            <td><span style="font:700 17px/1.3 Montserrat,sans-serif;color:#000;">Surface Pattern Design</span></td>
+            <td><span style="font:700 22.5px/1.3 Montserrat,sans-serif;color:#000;">Surface Pattern Design</span></td>
+          </tr>
+          <tr>
+            <td>Hero name and role</td><td>Home hero</td><td>24px · 600 and 500</td><td>22.5px · 600</td>
+            <td><span style="font:600 24px/1.2 Montserrat,sans-serif;color:#000;">Rachael Page</span></td>
+            <td><span style="font:600 22.5px/1.2 Montserrat,sans-serif;color:#000;">Rachael Page</span></td>
+          </tr>
+          <tr>
+            <td>Body copy</td><td>Bio, project copy, case study text</td><td>18px · 400 (measured)</td><td>18px · 400 (no change)</td>
+            <td><span style="font:400 18px/1.6 Montserrat,sans-serif;color:#000;">I design apps and websites, from first sketches to launch.</span></td>
+            <td><span style="font:400 18px/1.6 Montserrat,sans-serif;color:#000;">I design apps and websites, from first sketches to launch.</span></td>
+          </tr>
+          <tr>
+            <td>Card description</td><td>Project card summaries</td><td>14px · 400</td><td>14.4px · 400</td>
+            <td><span style="font:400 14px/1.5 Montserrat,sans-serif;color:#000;">A real look at how I use Claude.</span></td>
+            <td><span style="font:400 14.4px/1.5 Montserrat,sans-serif;color:#000;">A real look at how I use Claude.</span></td>
+          </tr>
+          <tr>
+            <td>Caption and meta</td><td>Dates, figure captions, filter pills</td><td>13.12px to 13.6px · 400 to 600</td><td>14.4px · 400</td>
+            <td><span style="font:400 13.6px/1.5 Montserrat,sans-serif;color:#000;">The same Food list, sorted differently.</span></td>
+            <td><span style="font:400 14.4px/1.5 Montserrat,sans-serif;color:#000;">The same Food list, sorted differently.</span></td>
+          </tr>
+          <tr>
+            <td>Uppercase label (H6)</td><td>Section labels, role labels, card dates</td><td>11px · 600; 12.8px · 600; 14px · 500 caps</td><td>11.5px · 600 caps</td>
+            <td><span style="font:600 11px/1.4 Montserrat,sans-serif;color:#888;text-transform:uppercase;letter-spacing:.08em;">Case study</span></td>
+            <td><span style="font:600 11.5px/1.4 Montserrat,sans-serif;color:#888;text-transform:uppercase;letter-spacing:.08em;">Case study</span></td>
+          </tr>
+          <tr>
+            <td>Pill button label</td><td>Email me and Copy Email buttons</td><td>14.4px · 600</td><td>14.4px · 600 (no change)</td>
+            <td><span style="font:600 14.4px/1.2 Montserrat,sans-serif;color:#fff;background:#000;padding:8px 18px;border-radius:100px;">Email me</span></td>
+            <td><span style="font:600 14.4px/1.2 Montserrat,sans-serif;color:#fff;background:#000;padding:8px 18px;border-radius:100px;">Email me</span></td>
+          </tr>
+          <tr>
+            <td>Testimonial quote</td><td>Testimonial blockquotes (Barlow Condensed)</td><td>18px · 400 · 1.5</td><td>18px · 400 (no change)</td>
+            <td><span style="font:400 18px/1.5 'Barlow Condensed',sans-serif;color:#000;">Rachael delivered a complete design system.</span></td>
+            <td><span style="font:400 18px/1.5 'Barlow Condensed',sans-serif;color:#000;">Rachael delivered a complete design system.</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="scale-note" style="margin-top:10px;">Body stays at 18px. The 86px display is three steps above H1. 69px is the two-step option if 86px is too large for the hero.</p>
+
+
     <div class="subsection">
       <div class="sub-label black">Montserrat — portfolio type scale</div>
       <div class="type-block">
@@ -1999,44 +2131,7 @@
           <div style="font-family:'Montserrat',sans-serif;font-size:48px;font-weight:800;color:#000;letter-spacing:-0.04em;line-height:1;margin-bottom:8px;">Analytical</div>
           <div style="font-family:'Montserrat',sans-serif;font-size:15px;font-weight:400;color:#888;line-height:1.7;">UX &amp; Product Designer · 20+ years experience · London / Berlin</div>
         </div>
-        <div class="type-scale">
-          <div class="type-scale-label">Type scale — rachaelpage.com</div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">72px · 800</span>
-            <span class="type-scale-use">Hero words (Analytical / Creative)</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:28px;font-weight:800;color:#000;letter-spacing:-0.04em;">Analytical</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">32px · 800</span>
-            <span class="type-scale-use">Work section heading</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:22px;font-weight:800;color:#000;letter-spacing:-0.03em;">Selected Work</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">24px · 700</span>
-            <span class="type-scale-use">Section heading / project title</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:18px;font-weight:700;color:#000;letter-spacing:-0.02em;">Ticklists App</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">16px · 700</span>
-            <span class="type-scale-use">Card title, bold label</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:14px;font-weight:700;color:#000;">Surface Pattern Design</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">15px · 400</span>
-            <span class="type-scale-use">Body / bio paragraph</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:13px;font-weight:400;color:#555;line-height:1.7;">20+ years experience across UX, product, and visual design.</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">14px · 300</span>
-            <span class="type-scale-use">Nav links</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:13px;font-weight:300;color:#000;">Work</span>
-          </div>
-          <div class="type-scale-row">
-            <span class="type-scale-size">12px · 600</span>
-            <span class="type-scale-use">Uppercase section label</span>
-            <span style="font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;color:#888;text-transform:uppercase;letter-spacing:1.5px;">Case Study</span>
-          </div>
-        </div>
+        
         <div class="type-rules">
           <div class="type-rule">
             <div class="type-rule-label do">Use</div>
